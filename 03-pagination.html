@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>pagination</title>
+
+    <style>
+      /*
+            SPACING SYSTEM (px)
+            2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+
+            FONT SIZE SYSTEM (px)
+            10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
+            */
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "inter", sans-serif;
+        color: #343a40;
+        line-height: 1;
+      }
+
+      .pagination {
+        width: 800px;
+        margin: 100px auto;
+        display: flex;
+        align-items: center;
+        align-content: center;
+        justify-content: center;
+        gap: 30px;
+      }
+
+      .btn {
+        background-color: #fff;
+        border: 2px solid #099268;
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+      }
+
+      .btn:hover {
+        background-color: #099268;
+      }
+
+      .btn:hover .btn-icon {
+        stroke: #fff;
+      }
+
+      .btn-icon {
+        height: 30px;
+        width: 30px;
+        stroke: #099268;
+      }
+
+      .numbers {
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.5;
+        color: #343a40;
+        display: flex;
+        gap: 30px;
+      }
+      .numbers a {
+        box-sizing: border-box;
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid transparent;
+      }
+
+      .numbers a,
+      .numbers a:visited {
+        text-decoration: none;
+        color: #343a40;
+      }
+
+      .numbers a:hover {
+        color: #fff;
+        background-color: #099268;
+        border: 2px solid #fff;
+      }
+
+      .numbers a.activo {
+        background-color: #099268;
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="pagination">
+      <div class="btn--left btn">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="btn-icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M15.75 19.5 8.25 12l7.5-7.5"
+          />
+        </svg>
+      </div>
+      <div class="numbers">
+        <a href="#">1</a>
+        <a href="#">2</a>
+        <a href="#" class="activo">3</a>
+        <a href="#">4</a>
+        <a href="#">5</a>
+        <a href="#">6</a>
+        <a href="#">...</a>
+        <a href="#">23</a>
+      </div>
+      <div class="btn--right btn">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="btn-icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m8.25 4.5 7.5 7.5-7.5 7.5"
+          />
+        </svg>
+      </div>
+    </div>
+  </body>
+</html>

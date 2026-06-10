@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>carusel</title>
+
+    <style>
+      /*
+      SPACING SYSTEM (px)
+      2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+
+      FONT SIZE SYSTEM (px)
+      10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
+      */
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "inter", sans-serif;
+        color: #343a40;
+        line-height: 1;
+      }
+
+      img {
+        height: 200px;
+        border-radius: 8px;
+        transform: scale(1.5);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+      }
+
+      .carusel {
+        background-color: #099268;
+        width: 800px;
+        margin: 100px auto; /* esta tecnica se usa para central el elemento*/
+        border-radius: 8px;
+        padding: 24px;
+        display: flex;
+        gap: 86px;
+        padding-left: 86px;
+        align-items: center;
+        position: relative;
+      }
+
+      .testimonial-text {
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.5;
+        color: #c3fae8;
+        margin-bottom: 32px;
+      }
+
+      .testimonial-author {
+        color: #63e6be;
+        font-size: 14px;
+        margin-bottom: 4px;
+      }
+
+      .testimonial-job {
+        font-size: 12px;
+        color: #e6fcf5;
+      }
+
+      .btn {
+        background-color: #fff;
+        border: none;
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        position: absolute;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+      }
+
+      .btn--right {
+        right: 0;
+        top: 50%;
+        transform: translate(50%, -50%);
+      }
+
+      .btn--left {
+        top: 50%;
+        left: 0;
+        transform: translate(-50%, -50%);
+      }
+      .btn-icon {
+        height: 24px;
+        width: 24px;
+        stroke: #099268;
+      }
+
+      .dots {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        display: flex;
+        gap: 12px;
+        transform: translate(-50%, 32px);
+      }
+
+      .dot {
+        height: 12px;
+        width: 12px;
+        background-color: #fff;
+        border: 2px solid #099268;
+        border-radius: 1000px;
+        cursor: pointer;
+      }
+      .dot-fill {
+        background-color: #099268;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="carusel">
+      <img src="maria.jpg" alt="maria de almeida" />
+      <blockquote class="testimonial">
+        <p class="testimonial-text">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Reiciendis
+          neque voluptatibus est, minima adipisci veniam maiores necessitatibus,
+          ad perferendis ipsam excepturi.
+        </p>
+        <p class="testimonial-author">Maria de Almeida</p>
+        <p class="testimonial-job">senior product manager at EDP comercial</p>
+      </blockquote>
+      <button class="btn btn--left">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="btn-icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M15.75 19.5 8.25 12l7.5-7.5"
+          />
+        </svg>
+      </button>
+      <button class="btn btn--right">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="btn-icon"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m8.25 4.5 7.5 7.5-7.5 7.5"
+          />
+        </svg>
+      </button>
+      <div class="dots">
+        <button class="dot dot-fill">&nbsp;</button>
+        <button class="dot">&nbsp;</button>
+        <button class="dot">&nbsp;</button>
+        <button class="dot">&nbsp;</button>
+      </div>
+    </div>
+  </body>
+</html>
