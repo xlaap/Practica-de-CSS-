@@ -25,13 +25,19 @@
 
       html {
         font-family: "Rubik", sans-serif;
-        color: #444;
+        color: white;
       }
 
       header {
-        background-color: orangered;
+        /* background-color: orangered; */
         height: 100vh;
         position: relative;
+        background-image: linear-gradient(
+            rgba(0, 0, 0, 0.6),
+            rgba(0, 0, 0, 0.6)
+          ),
+          url(hero.jpg);
+        background-size: cover;
       }
 
       .container {
@@ -41,10 +47,10 @@
 
       nav {
         font-size: 20px;
-        font-weight: 700;
+        font-weight: 900;
         display: flex;
         justify-content: space-between;
-        background-color: green;
+        /* background-color: green; */
       }
 
       .header-container {
@@ -61,6 +67,7 @@
       h1 {
         font-size: 52px;
         margin-bottom: 32px;
+        line-height: 1.05;
       }
 
       p {
@@ -99,7 +106,7 @@
       </nav>
       <div class="header-container">
         <div class="header-inner-container">
-          <h1>Healthy food delivered to your dor, every single day</h1>
+          <h1>A Healthy meal delivered to your dor, every single day</h1>
           <p>
             The smart 365-day-per-year subcription that will make you eat healty
             again. tailored to you personal taste and nutrition needs.
