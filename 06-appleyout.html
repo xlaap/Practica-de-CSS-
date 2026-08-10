@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>app layout</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: sans-serif;
+        color: #343a40;
+        height: 100vh;
+        font-size: 24px;
+        display: grid;
+        grid-template-columns: 80px 400px 1fr 259px;
+        grid-template-rows: 80px 1fr;
+      }
+      nav {
+        background-color: #343a40;
+        grid-row: 1/ -1;
+      }
+      menu {
+        background-color: #b197fc;
+        color: white;
+      }
+      section {
+        background-color: #f1f3f5;
+      }
+      aside {
+        background-color: #f1f3f5;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>nav</nav>
+    <menu>menu</menu>
+    <section>inbox</section>
+    <main>email view</main>
+    <aside>aditional info</aside>
+  </body>
+</html>
